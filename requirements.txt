@@ -1,0 +1,7 @@
+tkcalendar>=1.6.1
+matplotlib>=3.0.0
+plyer>=2.0.0
+
+#tkcalendar (calendar widget)
+#matplotlib (charts)
+#plyer (desktop notifications)
